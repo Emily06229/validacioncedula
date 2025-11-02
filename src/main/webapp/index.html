@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Validación de Cédula</title>
+  <style>
+    body { font-family: Arial; background: #f0f0f0; margin: 30px; }
+    form { background: #fff; padding: 20px; border-radius: 10px; width: 400px; box-shadow: 0 0 10px #ccc; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, select { width: 100%; padding: 8px; margin-top: 5px; }
+    button { margin-top: 15px; padding: 10px; background: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #45a049; }
+  </style>
+</head>
+<body>
+
+  <h2>Formulario de Validación de Cédula</h2>
+
+  <!-- Aquí comienza el formulario -->
+  <form action="validar" method="post">
+    
+    <!-- Campo para nombre -->
+    <label>Nombre:</label>
+    <input type="text" name="nombre" required>
+
+    <!-- Campo para apellido -->
+    <label>Apellido:</label>
+    <input type="text" name="apellido" required>
+
+    <!-- Campo para cédula -->
+    <label>Cédula (10 dígitos):</label>
+    <input type="text" name="cedula" maxlength="10" pattern="\d{10}" required>
+
+    <!-- Select con las carreras -->
+    <label>Carrera:</label>
+    <select name="carrera" required>
+      <option value="">-- Selecciona una carrera --</option>
+      <option>Desarrollo de software</option>
+      <option>Marketing</option>
+      <option>Multimedia</option>
+      <option>Veterinaria</option>
+    </select>
+
+    <!-- Fecha de nacimiento -->
+    <label>Fecha de nacimiento:</label>
+    <input type="date" name="fechaNacimiento" required>
+
+    <!-- Botón para enviar -->
+    <button type="submit">Procesar</button>
+  </form>
+
+</body>
+</html>
